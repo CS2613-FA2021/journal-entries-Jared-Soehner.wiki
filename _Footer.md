@@ -1,4 +1,4 @@
-[Python](https://github.com/CS2613-FA2021/journal-entries-Jared-Soehner/wiki/Python)
+# [Python](https://github.com/CS2613-FA2021/journal-entries-Jared-Soehner/wiki/Python)
 
 [JavaScript](https://github.com/CS2613-FA2021/journal-entries-Jared-Soehner/wiki/JavaScript)
 
