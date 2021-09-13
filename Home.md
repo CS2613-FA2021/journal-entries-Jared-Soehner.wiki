@@ -1,1 +1,1 @@
--
+Welcome to the Jared's Journal Wiki
