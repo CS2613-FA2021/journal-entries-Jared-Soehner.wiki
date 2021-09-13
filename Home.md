@@ -1,1 +1,1 @@
-## ### Welcome to the Jared's Journal Wiki
+## Welcome to the Jared's Journal Wiki
