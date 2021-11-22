@@ -1,9 +1,10 @@
 # **• Values, definitions, and expressions**  <br/>
-## Racket is weird..... ideally you use (define _aName) when you want to use a variable
-## however racket is also king of recursion where if you want to write a function the last value that is computed is the value that is returned.
-## For example definitions/expressions:
-## (define a 5) Will define a with the value 5
-## (define result(iterate (rest lst))) was used in my question 3 to define results with the value returned from the iteration function
+  Racket is weird..... ideally you use (define _aName) when you want to use a variable
+  however racket is also king of recursion where if you want to write a function the last value that is computed is the value that is 
+  returned.
+  For example definitions/expressions:
+  (define a 5) Will define a with the value 5
+  (define result(iterate (rest lst))) was used in my question 3 to define results with the value returned from the iteration function
 
 As for functions/methods you use (define (aName Ninputs.....) with the closing bracket being the end of this function
 For example:
