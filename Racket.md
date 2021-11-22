@@ -71,12 +71,12 @@
     Racket is a compiled language, it is a part of the Lisp family and is derivative of Scheme. Racket has built-in functionality just like other 
     functional/non-function languages
   
-   Programmer defined Modules:
-   Functions and modules are available to the programmer to increase the complexity of the program without attempting every task or function from 
-   scratch
+    Programmer defined Modules:
+    Functions and modules are available to the programmer to increase the complexity of the program without attempting every task or function from 
+    scratch
    
-   Dev Environment:
-   For this block we used Dr. Racket as our dev environment- The user has the option to increase or decrease the memory being used
+    Dev Environment:
+    For this block we used Dr. Racket as our dev environment- The user has the option to increase or decrease the memory being used
 
 # **• Syntax And Semantics** <br/>
     Most importantly, racket uses prefix notation 
