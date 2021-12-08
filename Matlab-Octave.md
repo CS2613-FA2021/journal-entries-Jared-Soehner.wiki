@@ -34,10 +34,10 @@
              -table2cell(x) Converts A Table To Cell
              -cell2mat() Converts A Cell To A Matrix
 # **• Librarys** 
-       [Fitting Library Reference ](https://www.mathworks.com/help/curvefit/fit.html)
-       -Curve Fitting Toolbox - Allows you to take various x and y components and generate a line of best fit
-       -Ex. fit(x,y,'poly1')
-       ![](https://www.mathworks.com/help/examples/curvefit/win64/FitaQuadraticCurveExample_01.png)
+        [Fitting Library Reference ](https://www.mathworks.com/help/curvefit/fit.html)
+        -Curve Fitting Toolbox - Allows you to take various x and y components and generate a line of best fit
+        -Ex. fit(x,y,'poly1')
+        ![](https://www.mathworks.com/help/examples/curvefit/win64/FitaQuadraticCurveExample_01.png)
 
 # **• Under The Hood** <br/>
     [Supporting Help](https://www.mathworks.com/help/matlab/)
