@@ -88,6 +88,6 @@
           Will display a bit more advanced string with multiple variables pretty much like a printf function in java.
 
 # **• Supported Paradigms** <br/>
-     While Matlab has a hefty price tag attached to it offers many amazing tools and packages that take care of practically any application 
-     required. Nevertheless with these many packages pre-loaded this takes up a lot of memory space and power leading it to not be the most
-     portable with respect to lower-level hardware
+      While Matlab has a hefty price tag attached to it offers many amazing tools and packages that take care of practically any application 
+      required. Nevertheless with these many packages pre-loaded this takes up a lot of memory space and power leading it to not be the most
+      portable with respect to lower-level hardware
